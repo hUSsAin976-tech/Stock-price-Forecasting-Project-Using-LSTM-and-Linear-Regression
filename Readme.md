@@ -1,0 +1,1 @@
+Making a Maching project and compare two models to compare Linear regression and 4 layer LSTM. The user selects at runtime whether to predict the Open or Close price, and results are evaluated using standard regression metrics.
